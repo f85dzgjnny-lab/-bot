@@ -1,0 +1,26 @@
+{
+    "b345e049-55eb-4fad-a843-b1771e3e9104": {
+        "name": "ISIAKA",
+        "owner_id": "1506564039277547582",
+        "paypay_id": null,
+        "log_channel_id": null,
+        "private_log_channel_id": null,
+        "products": []
+    },
+    "e37f7986-6e25-4eff-bd72-263b20abe1ec": {
+        "name": "JMJK",
+        "owner_id": "1506564039277547582",
+        "paypay_id": null,
+        "log_channel_id": null,
+        "private_log_channel_id": null,
+        "products": []
+    },
+    "1e8cfb75-47bb-426d-90a4-42ac7b70fb23": {
+        "name": "あか",
+        "owner_id": "1138461203514015844",
+        "paypay_id": null,
+        "log_channel_id": null,
+        "private_log_channel_id": null,
+        "products": []
+    }
+}
